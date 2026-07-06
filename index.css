@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Custom Boardroom Apple Palette */
+  --color-apple-primary: #1E40AF;
+  --color-apple-secondary: #C026D3;
+  --color-apple-accent: #E879F9;
+  --color-apple-bg: #F5F7FF;
+}
+
+/* Custom premium styling overlays */
+body {
+  background-color: var(--color-apple-bg);
+  font-family: var(--font-sans);
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+/* Webkit Scrollbar Styling for Executive Dashboard look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(232, 121, 249, 0.05);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 64, 175, 0.2);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(30, 64, 175, 0.4);
+}
+
+.glassmorphism {
+  background: rgba(245, 247, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(192, 38, 211, 0.08);
+}
+
+/* Elegant micro-interactive custom shadow */
+.card-shadow {
+  box-shadow: 0 4px 24px -4px rgba(30, 64, 175, 0.04), 0 1px 4px -1px rgba(30, 64, 175, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.card-shadow:hover {
+  box-shadow: 0 12px 32px -6px rgba(30, 64, 175, 0.08), 0 2px 8px -1px rgba(30, 64, 175, 0.03);
+  transform: translateY(-2px);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Apple BrandIQ",
+  "description": "An enterprise-grade, AI-powered Brand Strategy and Customer Loyalty Decision Support Platform built for Apple's Brand Management Team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
